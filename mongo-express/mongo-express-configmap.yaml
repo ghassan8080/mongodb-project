@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mongo-express-configmap
+  namespace: default
+data:
+  ME_CONFIG_MONGODB_SERVER: mongodb-service
+  ME_CONFIG_MONGODB_PORT: "27017"
+  ME_CONFIG_BASICAUTH_USERNAME: admin
+  ME_CONFIG_BASICAUTH_PASSWORD: pass123
+  # Note: In production, use secure passwords and consider using secrets
